@@ -1,0 +1,385 @@
+[
+{
+  "model": "products.category",
+  "pk": 1,
+  "fields": {
+    "name": "Electronics"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 2,
+  "fields": {
+    "name": "Clothing"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 3,
+  "fields": {
+    "name": "Home and Kitchen"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 4,
+  "fields": {
+    "name": "Sports and Fitness"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 5,
+  "fields": {
+    "name": "Books"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 1,
+  "fields": {
+    "name": "wireless"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 2,
+  "fields": {
+    "name": "portable"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 3,
+  "fields": {
+    "name": "rechargeable"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 4,
+  "fields": {
+    "name": "cotton"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 5,
+  "fields": {
+    "name": "lightweight"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 6,
+  "fields": {
+    "name": "waterproof"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 7,
+  "fields": {
+    "name": "reusable"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 8,
+  "fields": {
+    "name": "indoor"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 9,
+  "fields": {
+    "name": "outdoor"
+  }
+},
+{
+  "model": "products.tag",
+  "pk": 10,
+  "fields": {
+    "name": "beginner-friendly"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "Wireless Headphones",
+    "description": "Lightweight wireless headphones with rechargeable battery and clear audio for everyday use.",
+    "category": 1,
+    "tags": [
+      1,
+      3,
+      5
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "name": "Bluetooth Speaker",
+    "description": "Portable wireless speaker with rechargeable battery for indoor and outdoor listening.",
+    "category": 1,
+    "tags": [
+      1,
+      2,
+      3,
+      8,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "name": "Wireless Mouse",
+    "description": "Lightweight wireless mouse suitable for everyday office work and travel.",
+    "category": 1,
+    "tags": [
+      1,
+      2,
+      5
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "Power Bank",
+    "description": "Portable rechargeable power bank for charging mobile devices while travelling.",
+    "category": 1,
+    "tags": [
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "Cotton T-Shirt",
+    "description": "Lightweight cotton T-shirt designed for comfortable everyday wear.",
+    "category": 2,
+    "tags": [
+      4,
+      5
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "Cotton Hoodie",
+    "description": "Soft cotton hoodie suitable for casual indoor and outdoor use.",
+    "category": 2,
+    "tags": [
+      4,
+      8,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "Rain Jacket",
+    "description": "Lightweight waterproof jacket designed for outdoor activities during rainy weather.",
+    "category": 2,
+    "tags": [
+      5,
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "Running Shorts",
+    "description": "Lightweight shorts designed for running and outdoor exercise.",
+    "category": 2,
+    "tags": [
+      5,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "Reusable Water Bottle",
+    "description": "Lightweight reusable water bottle suitable for indoor and outdoor activities.",
+    "category": 3,
+    "tags": [
+      5,
+      7,
+      8,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "Rechargeable Desk Lamp",
+    "description": "Portable rechargeable desk lamp designed for indoor reading and work.",
+    "category": 3,
+    "tags": [
+      2,
+      3,
+      8
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "Cotton Kitchen Towels",
+    "description": "Reusable cotton kitchen towels for everyday household cleaning.",
+    "category": 3,
+    "tags": [
+      4,
+      7,
+      8
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "Storage Containers",
+    "description": "Reusable storage containers for organizing food and household items.",
+    "category": 3,
+    "tags": [
+      7,
+      8
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "Yoga Mat",
+    "description": "Lightweight yoga mat suitable for beginner-friendly indoor exercise.",
+    "category": 4,
+    "tags": [
+      5,
+      8,
+      10
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "name": "Resistance Bands",
+    "description": "Portable resistance bands designed for beginner-friendly strength training.",
+    "category": 4,
+    "tags": [
+      2,
+      8,
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "name": "Waterproof Sports Bag",
+    "description": "Lightweight waterproof sports bag for outdoor training and travel.",
+    "category": 4,
+    "tags": [
+      2,
+      5,
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "name": "Skipping Rope",
+    "description": "Portable skipping rope suitable for beginner-friendly fitness routines.",
+    "category": 4,
+    "tags": [
+      2,
+      8,
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "name": "Python for Beginners",
+    "description": "Beginner-friendly introduction to Python programming with practical examples.",
+    "category": 5,
+    "tags": [
+      8,
+      10
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "name": "Django Fundamentals",
+    "description": "Practical beginner-friendly guide to building web applications using Django.",
+    "category": 5,
+    "tags": [
+      8,
+      10
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "name": "Outdoor Survival Guide",
+    "description": "Portable guide covering essential outdoor survival techniques.",
+    "category": 5,
+    "tags": [
+      2,
+      9
+    ]
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "name": "Home Cooking Basics",
+    "description": "Beginner-friendly introduction to preparing simple meals at home.",
+    "category": 5,
+    "tags": [
+      8,
+      10
+    ]
+  }
+}
+]
