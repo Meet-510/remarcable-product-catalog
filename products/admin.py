@@ -18,7 +18,6 @@ class TagAdmin(admin.ModelAdmin):
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
     list_display = ["name", "category"]
-    list_select_related = ["category"]
     search_fields = ["name", "description"]
     list_filter = ["category", "tags"]
     filter_horizontal = ["tags"]

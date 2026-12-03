@@ -14,7 +14,7 @@ The public repository URL is a pending submission step; until it exists, start f
 
 ```bash
 cd product_catalog
-python -m venv .venv
+python3.12 -m venv .venv
 ```
 
 Activate the virtual environment.
@@ -94,7 +94,7 @@ The tests create their own records in a separate test database and do not depend
 - Every product belongs to exactly one category. Categories cannot be deleted while products still reference them (`on_delete=PROTECT`).
 - Products can have zero or more tags.
 - Description search is case-insensitive (`icontains`) and only searches the description field. Leading and trailing whitespace is trimmed; an empty search is ignored.
-- Multiple selected tags use OR semantics: a product matches if it has at least one of them. The assignment does not specify AND or OR, and OR is the more common behaviour for tag filters.
+- Multiple selected tags use OR semantics: a product matches if it has at least one of them. The assignment does not specify AND or OR.
 - Different filter groups (search, category, tags) are combined with AND.
 - Category and tag IDs that are not positive integers (for example `abc`, `0`, `-1`, `1.5`) are ignored, as if that value had not been sent. Other valid values in the same request still apply.
 - Valid IDs that do not match an existing category or tag return no products.

@@ -18,11 +18,11 @@ def parse_id(value: str) -> int | None:
 def product_list(request):
     search = request.GET.get("q", "").strip()
     category_id = parse_id(request.GET.get("category", ""))
-    tag_ids = [
-        tag_id
-        for value in request.GET.getlist("tags")
-        if (tag_id := parse_id(value)) is not None
-    ]
+    tag_ids = []
+    for value in request.GET.getlist("tags"):
+        tag_id = parse_id(value)
+        if tag_id:
+            tag_ids.append(tag_id)
 
     products = (
         Product.objects.select_related("category")
